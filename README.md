@@ -8,6 +8,8 @@ Dự án thực hành các thuật toán học máy **K-Means (Phân cụm khôn
 
 ```text
 Nhom1/
+├── .gitignore                                          # Loại trừ file tạm, .venv và Jupyter checkpoints
+├── requirements.txt                                    # Danh sách thư viện Python cần cài đặt
 ├── KMEANS_01_ChatLuongKhongKhi.csv                     # Bộ dữ liệu chất lượng không khí (420 mẫu, 4 thuộc tính)
 ├── KMEANS_01_ChatLuongKhongKhi.ipynb                   # Jupyter Notebook thực hành phân cụm K-Means (10 mục)
 ├── Huấn luyện KMEANS - Yêu cầu nội dung thực hiện.docx # Tài liệu yêu cầu bài thực hành K-Means
@@ -73,11 +75,11 @@ Việc tạo môi trường ảo giúp tránh xung đột phiên bản thư vi�
 
 ### Bước 3: Cài đặt các thư viện cần thiết
 
-Cập nhật `pip` và cài đặt toàn bộ thư viện phục vụ phân tích dữ liệu, vẽ biểu đồ, huấn luyện K-Means và chạy Jupyter Notebook:
+Cập nhật `pip` và cài đặt toàn bộ thư viện từ file `requirements.txt`:
 
 ```bash
 python -m pip install --upgrade pip
-pip install numpy pandas matplotlib seaborn scikit-learn ipykernel jupyter
+pip install -r requirements.txt
 ```
 
 Kiểm tra nhanh các thư viện đã cài thành công:
