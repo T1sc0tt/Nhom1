@@ -162,7 +162,7 @@ Chọn file `KMEANS_01_ChatLuongKhongKhi.ipynb` hoặc `KNN_01_DanhGiaCanHo.ipyn
 
 ## 7. Báo cáo tổng hợp (`BaoCao_Nhom1.docx`)
 
-Tệp `BaoCao_Nhom1.docx` trình bày đầy đủ cơ sở lý thuyết, quy trình thực nghiệm, bảng số liệu, `19` biểu đồ trích xuất trực tiếp từ hai notebook và phân tích kết quả cho cả K-Means và KNN theo chuẩn báo cáo đại học.
+Tệp `BaoCao_Nhom1.docx` trình bày đầy đủ cơ sở lý thuyết, quy trình thực nghiệm, bảng số liệu, `20` biểu đồ trích xuất trực tiếp từ hai notebook và phân tích kết quả cho cả K-Means và KNN theo chuẩn báo cáo đại học.
 
 - **Mục lục & Danh mục tự động:** Giữ `Ctrl + Click` vào bất kỳ mục nào trong **Mục Lục**, **Danh mục các Bảng biểu** hoặc **Danh mục các Hình vẽ** để nhảy trực tiếp đến vị trí tương ứng.
 - **Cập nhật số trang khi chỉnh sửa:** Chuột phải vào vùng Mục lục/Danh mục trong Microsoft Word → **Update Field** → **Update entire table**.
